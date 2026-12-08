@@ -26,19 +26,19 @@
           },
           "latest": "1.16.5"
         },
-        "1.16.5": {
+        "26.4-rc-2": {
           "runtime": "docker",
           "image": "eclipse-temurin:17-jre",
-          "package_url": "https://download.fastmirror.net/download/Vanilla/release/1.16.5-1b557e7b",
+          "package_url": "https://download.fastmirror.net/download/Paper/26.4-rc-2/build48",
           "sha256": "",
           "price": 0,
           "title": {
-            "en": "Vanilla 1.16.5",
-            "zh": "原版 1.16.5"
+            "en": "Vanilla 26.4-rc-2",
+            "zh": "原版 26.4-rc-2"
           },
           "description": {
-            "en": "Vanilla Minecraft server jar 1.16.5 (build 1b557e7b).",
-            "zh": "我的世界原版服务器 1.16.5 (构建 1b557e7b)。"
+            "en": "Vanilla Minecraft server jar 26.4-rc-2.",
+            "zh": "我的世界原版服务器 26.4-rc-2。"
           }
         }
       }
